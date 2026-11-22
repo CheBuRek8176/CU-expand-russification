@@ -1,28 +1,28 @@
 {
   "stat": {
     "comment":"ВНИМАНИЕ: ПЕРЕВОД В РАЗРАБОТКЕ!!!/ATTENTION: TRANSLATION IS UNDER DEVELOPMENT!!!",
-    "strength": "STRENGTH",
-    "resilience": "RESILIENCE",
-    "intellect": "INTELLECT",
-    "mobility": "MOBILITY",
-    "leap_power": "LEAP POWER",
-    "toughness": "TOUGHNESS",
-    "regen_rate": "REGEN RATE",
-    "immunity": "IMMUNITY"
+    "strength": "СИЛА",
+    "resilience": "ВЫНОСЛИВОСТЬ",
+    "intellect": "ИНТЕЛЛЕКТ",
+    "mobility": "ПОДВИЖНОСТЬ",
+    "leap_power": "СИЛА ПРЫЖКА",
+    "toughness": "ЗДОРОВЬЕ",
+    "regen_rate": "СКОРОСТЬ РЕГЕНЕРАЦИИ",
+    "immunity": "ИММУНИТЕТ"
   },
 
   "alert": {
-    "unlocked": "Gunsaw Genetics | Species unlocked",
-    "roza_prog": "Gunsaw Genetics | Species Progress\nRoza 1/2",
-    "shelly_prog": "Gunsaw Genetics | Species Progress\nShelly 1/2"
+    "unlocked": "Gunsaw Genetics | Вид разблокирован",
+    "roza_prog": "Gunsaw Genetics | Прогресс разблок.\nРоза 1/2",
+    "shelly_prog": "Gunsaw Genetics | Прогресс разблок.\nШелли 1/2"
   },
 
   "moodle": {
     "icke": {
-      "rage_title": "Berserker Rage",
-      "rage_desc": "Massive adrenaline dump. Increased damage output and pain tolerance.",
-      "crash_title": "Rage Crash",
-      "crash_desc": "The adrenaline has faded. Exhaustion is setting in. Mobility severely reduced."
+      "rage_title": "Ярость",
+      "rage_desc": "Мощнейший выброс адреналина. Увеличен урон, ты ощущаешь меньше боли.",
+      "crash_title": "Спад ярости",
+      "crash_desc": "Адреналин начинает спадать. Ты чувствуешь усталость. Подвижность сильно снижена."
     },
 
     "baron": {
